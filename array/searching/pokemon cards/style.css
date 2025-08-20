@@ -1,0 +1,35 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing:0%;
+
+}
+html,body{
+    height:100%;
+    width:100%;
+}
+#container{
+    height:100%;
+    width:100%;
+    display:flex;
+    justify-content:center; 
+    align-items:center;
+}
+.card{
+    height:100px;
+    width:75px;
+    border:2px solid black;
+    border-radius:10px ;
+    margin-left:5px;
+    margin-top:5px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+card img{
+    height:100%;
+    width:100%;
+
+
+}
